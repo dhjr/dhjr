@@ -5,7 +5,7 @@ CSE Undergraduate @ GEC Kottayam<br>
 
 ## Let's connect!
 
-[Portfolio](https://dhjr.vercel.app) · [LinkedIn](https://linkedin.com/in/dhananjayr) · [X](https://x.com/dhananjayr_) · [YouTube](https://youtube.com/@letthedevscook) · [Instagram](https://instagram.com/dhananjayr_) · [Discord](https://discord.gg/dhananjayr) · [Email](mailto:dhjr.dev@gmail.com)
+[Portfolio](https://dhananjayr.com) · [LinkedIn](https://linkedin.com/in/dhananjayr) · [X](https://x.com/dhananjayr_) · [YouTube](https://youtube.com/@letthedevscook) · [Discord](https://discord.gg/dhananjayr) · [Email](mailto:dhjr.dev@gmail.com)
 
 
 ## Notable work
